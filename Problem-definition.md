@@ -1,3 +1,6 @@
+# Need statement:
+Semi-automatic card sheet cutting machine.
+## 1.1 Question and answer
 |si no|Questions|Answers|Objective|Functions|Constraint|
 |-----|---------|-------|---------|---------|----------|
 |01|How much should the machine cost|It should not cost more than Rs 3000|||YES|
@@ -10,3 +13,4 @@
 |08|Any specifications?|Cut different shapes and sizes of cardsheet||YES|	
 |09|Any specifications?|siren and sensor after completion of cutting the sheet||YES|
 
+## 1.2 Identifying Client's Objectives
