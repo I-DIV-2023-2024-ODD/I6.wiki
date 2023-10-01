@@ -4,7 +4,7 @@ Semi-automatic card sheet cutting machine.
 |si no|Questions|Answers|Objective|Functions|Constraint|
 |-----|---------|-------|---------|---------|----------|
 |01|How much should the machine cost?|It should not cost more than Rs.5000|||YES|
-|02|How much should the machine weigh?|It should weigh upto 3.5 kg|||YES|
+|02|How much should the machine weigh?|It should weigh upto 3.5 kgs|||YES|
 |03|What feature should the machine have?|It should be semi-automatic|YES|		
 |04|Should the machine run on battery or electricity?|Electricity|YES|
 |05|What material should be used to make the machine?|Iron|||YES|				
