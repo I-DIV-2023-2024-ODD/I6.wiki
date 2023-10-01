@@ -1,7 +1,7 @@
 # Need statement:
 Semi-automatic card sheet cutting machine.
 ## 1.1 Question and answer
-|si no|Questions|Answers|Objective|Functions|Constraint|
+|SI.No|Questions|Answers|Objective|Functions|Constraint|
 |-----|---------|-------|---------|---------|----------|
 |01|How much should the machine cost?|It should not cost more than Rs.5000|||YES|
 |02|How much should the machine weigh?|It should weigh upto 3.5 kgs|||YES|
