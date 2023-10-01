@@ -8,10 +8,11 @@ Semi-automatic card sheet cutting machine.
 |03|What feature should the machine have?|It should be semi-automatic|YES|		
 |04|Should the machine run on battery or electricity?|Electricity|YES|
 |05|What material should be used to make the machine?|Iron|||YES|				
-|06|Any specifications regarding the function of machine?|It should have a covering for safety purpose|YES|
+|06|Any specific feature?|It should have a covering for safety purpose|YES|
 |07|Should the machine be portable or immovable?|portable|YES|	
 |08|Any specifications?|Cut different shapes and sizes of cardsheet||YES|	
 |09|Any specifications?|siren and sensor after completion of cutting the sheet||YES|
+|10|How many sheets should be cut per minute?|At least 3 sheets per minute|
 
 ## 1.2 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
@@ -19,7 +20,7 @@ Step 1: Prepare a list of design objectives
 |-----|----------|
 |1|Machine should be semi-automatic|
 |2|Machine should run on electricity|
-|3|Mchine should be portable|
+|3|Machine should be portable|
 |4|Machine should be safe|
 ### Problem definition version 1.1
 Design a Semi-automatic card sheet cutting machine which runs on electricity,it should be portable and safe.
@@ -36,7 +37,7 @@ Step 1: Prepare a list of design constraints
 Design a  semi-automatic card sheet cutting machine which runs on electricity, it should be portable and safe. Machine should be made up of iron which must cut at least 3 sheets per minute and should weigh upto 3.5 Kgs. Cost of machine should not exceed Rs.5000.
 
 ## 1.4 Establish Functions
-Step 1:Prepare a list o design functions
+Step 1:Prepare a list of design functions
 |SI.No|Functions|
 |-----|---------|
 |1|Cut different shapes and sizes of card sheet|
