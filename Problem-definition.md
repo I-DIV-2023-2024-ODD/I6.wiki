@@ -12,7 +12,7 @@ Semi-automatic card sheet cutting machine.
 |07|Should the machine be portable or immovable?|portable|YES|	
 |08|Any specifications?|Cut different shapes and sizes of cardsheet||YES|	
 |09|Any specifications?|siren and sensor after completion of cutting the sheet||YES|
-|10|How many sheets should be cut per minute?|At least 3 sheets per minute|
+|10|How many sheets should be cut per minute?|At least 3 sheets per minute|||YES|
 
 ## 1.2 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
