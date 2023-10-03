@@ -1,6 +1,7 @@
 # Need statement:
 Semi-automatic card sheet cutting machine.
 ## 1.1 Question and answer
+                     Table 1: Questions and answers
 |SI.No|Questions|Answers|Objective|Functions|Constraint|
 |-----|---------|-------|---------|---------|----------|
 |01|How much should the machine cost?|It should not cost more than Rs.5000|||YES|
@@ -16,6 +17,7 @@ Semi-automatic card sheet cutting machine.
 
 ## 1.2 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
+            Table 2: Objectives identified
 |SI.no|Objectives|
 |-----|----------|
 |1|Machine should be semi-automatic|
@@ -27,6 +29,7 @@ Design a Semi-automatic card sheet cutting machine which runs on electricity,it 
 
 ## 1.3 Identify Constraints
 Step 1: Prepare a list of design constraints
+      Table 3: Identified Constraints
 |SI.No|Constraints|
 |-----|-----------|
 |1|Cost of machine should not exceed Rs.5000|
@@ -38,6 +41,7 @@ Design a  semi-automatic card sheet cutting machine which runs on electricity, i
 
 ## 1.4 Establish Functions
 Step 1:Prepare a list of design functions
+          Table 4: Identified Functions
 |SI.No|Functions|
 |-----|---------|
 |1|Cut different shapes and sizes of card sheet|
